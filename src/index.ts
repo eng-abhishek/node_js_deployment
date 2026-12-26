@@ -14,7 +14,9 @@ app.get("/", (req: Request, res: Response) => {
   return res.send("It's working 🙌");
 });
 
-
+app.get("/test-app", (req: Request, res: Response) => {
+  return res.send("Ok is Test App ");
+});
 
 
 app.listen(PORT, () => console.log(`Server is running on PORT ${PORT}`));
